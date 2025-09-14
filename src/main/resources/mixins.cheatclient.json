@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "com.client.cheat.mixins",
+  "refmap": "mixins.cheatclient.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MixinEntityPlayerSP",
+    "MixinMinecraft",
+    "MixinNetworkManager",
+    "MixinEntityRenderer",
+    "MixinGuiIngame"
+  ]
+}
