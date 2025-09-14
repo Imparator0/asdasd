@@ -1,0 +1,16 @@
+[
+{
+  "modid": "cheatclient",
+  "name": "Cheat Client",
+  "description": "Advanced Minecraft 1.8.9 Cheat Client",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["CheatDev"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
